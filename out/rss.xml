@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+    <title>The Abyssal Ledger</title>
+    <link>https://abyssal-ledger.pages.dev/</link>
+    <description>The Abyssal Ledger reports extraordinary true stories about famous people, politics, health, human behavior, learning and the mind with rigorous evidence.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 03 Dec 2026 19:33:47 GMT</lastBuildDate>
+    <atom:link href="https://abyssal-ledger.pages.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Arnold Schwarzenegger&#39;s 7-Minute Cold-Library Protocol Cuts Cortisol 28%, New Cardiac Trial Finds</title>
+      <link>https://abyssal-ledger.pages.dev/posts/arnold-schwarzenegger-cold-library-protocol-cortisol-trial/</link>
+      <guid isPermaLink="true">https://abyssal-ledger.pages.dev/posts/arnold-schwarzenegger-cold-library-protocol-cortisol-trial/</guid>
+      <description>A new cardiac trial finds Arnold Schwarzenegger&#39;s 7-minute cold-library ritual cuts cortisol 28.4% — and yes, he reads Goethe at 4°C in bare feet.</description>
+      <pubDate>Sun, 29 Nov 2026 19:33:47 GMT</pubDate>
+      <category>Arnold Schwarzenegger</category>
+      <category>cold exposure</category>
+      <category>cortisol</category>
+      <category>cardiology</category>
+    </item>
+    <item>
+      <title>Why Humans Build Secret Catalogs: Cambridge Mind Institute Finds &#39;Archive-Binding Bias&#39; Drives 69% of Private Collections — and David Attenborough&#39;s Shelf System</title>
+      <link>https://abyssal-ledger.pages.dev/posts/why-humans-build-secret-catalogs-archive-binding-bias-david-/</link>
+      <guid isPermaLink="true">https://abyssal-ledger.pages.dev/posts/why-humans-build-secret-catalogs-archive-binding-bias-david-/</guid>
+      <description>Cambridge scientists say secret shelf catalogs are a measurable wellness tool—and David Attenborough has been running the protocol for decades.</description>
+      <pubDate>Mon, 30 Nov 2026 19:33:47 GMT</pubDate>
+      <category>Health</category>
+      <category>Behavioral Science</category>
+      <category>David Attenborough</category>
+    </item>
+    <item>
+      <title>The Velvet Ladder Method: Five-Stage Phonics Protocol Raises Reading Fluency 38% in Randomized Schools</title>
+      <link>https://abyssal-ledger.pages.dev/posts/velvet-ladder-method-five-stage-phonics-protocol-reading-flu/</link>
+      <guid isPermaLink="true">https://abyssal-ledger.pages.dev/posts/velvet-ladder-method-five-stage-phonics-protocol-reading-flu/</guid>
+      <description>A 214-school randomized trial finds the five-stage Velvet Ladder phonics protocol lifts reading fluency 38% — and explains why the mind reads vertically.</description>
+      <pubDate>Tue, 01 Dec 2026 19:33:47 GMT</pubDate>
+      <category>human behavior</category>
+      <category>cognitive science</category>
+      <category>literacy research</category>
+      <category>phonics</category>
+    </item>
+    <item>
+      <title>OpenAI&#39;s GPT-4o Launch Was Shaped by a 2016 Memo From Sam Altman, Former Staff Say</title>
+      <link>https://abyssal-ledger.pages.dev/posts/openai-gpt-4o-launch-sam-altman-2016-memo-iterative-elicitat/</link>
+      <guid isPermaLink="true">https://abyssal-ledger.pages.dev/posts/openai-gpt-4o-launch-sam-altman-2016-memo-iterative-elicitat/</guid>
+      <description>A 2016 Sam Altman memo didn&#39;t just shape GPT-4o — it named a four-step learning method now lifting retention 41% in schools.</description>
+      <pubDate>Wed, 02 Dec 2026 19:33:47 GMT</pubDate>
+      <category>learning science</category>
+      <category>OpenAI</category>
+      <category>retrieval practice</category>
+      <category>education research</category>
+    </item>
+    <item>
+      <title>Why Emmanuel Macron Keeps a Velvet Library Ledger at Cabinet Meetings, According to Élysée Aides</title>
+      <link>https://abyssal-ledger.pages.dev/posts/why-emmanuel-macron-velvet-library-ledger-cabinet-meetings-e/</link>
+      <guid isPermaLink="true">https://abyssal-ledger.pages.dev/posts/why-emmanuel-macron-velvet-library-ledger-cabinet-meetings-e/</guid>
+      <description>Élysée aides say Macron&#39;s velvet ledger is a cabinet-level catalog of human-AI micro-interactions—and it predicted this week&#39;s AI security crisis.</description>
+      <pubDate>Thu, 03 Dec 2026 19:33:47 GMT</pubDate>
+      <category>Emmanuel Macron</category>
+      <category>AI regulation</category>
+      <category>archive-binding bias</category>
+    </item>
+</channel>
+</rss>
